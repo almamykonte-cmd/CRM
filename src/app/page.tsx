@@ -29,7 +29,7 @@ export default function Dashboard() {
   const [reminderForm,setReminderForm]=useState({title:"Relancer un prospect",due_at:"",lead_id:""});
   const [showReminder,setShowReminder]=useState(false), [showNotifications,setShowNotifications]=useState(false), [appointmentLeadSearch,setAppointmentLeadSearch]=useState("");
   const [newUser,setNewUser]=useState({username:"",full_name:"",email:"",password:"",role:"commercial"}), [userBusy,setUserBusy]=useState(false), [userMessage,setUserMessage]=useState("");
-  const [userEmails,setUserEmails]=useState<Record<string,string>>({}), [editingUser,setEditingUser]=useState<{id:string;full_name:string;email:string;role:string;is_active:boolean}|null>(null);
+  const [userEmails,setUserEmails]=useState<Record<string,string>>({}), [userNames,setUserNames]=useState<Record<string,string>>({}), [editingUser,setEditingUser]=useState<{id:string;full_name:string;email:string;role:string;is_active:boolean}|null>(null);
   const [userActionMessage,setUserActionMessage]=useState("");
   const [firstPassword,setFirstPassword]=useState(""); const [firstPasswordConfirm,setFirstPasswordConfirm]=useState(""); const [passwordChangeBusy,setPasswordChangeBusy]=useState(false); const [passwordChangeMessage,setPasswordChangeMessage]=useState("");
   const [assignmentSearch,setAssignmentSearch]=useState(""), [assignmentCategory,setAssignmentCategory]=useState("all"), [assignmentOwner,setAssignmentOwner]=useState("all"), [assignmentStatus,setAssignmentStatus]=useState("all");
